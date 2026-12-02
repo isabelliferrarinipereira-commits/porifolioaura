@@ -1,0 +1,14 @@
+body{
+    background-image: url("https://media.tenor.com/1JERdJ2T3awAAAAM/consultora-jequiti-mulheres.gif");
+    background-size: 50%;
+}
+h1{
+     background-color: rgb(60, 51, 39);
+    text-align: center;
+}
+
+ p{
+     background-color: rgb(181, 168, 153);
+    text-align: center;
+    font-size: 250%;
+ }
